@@ -1,0 +1,42 @@
+export const translations = {
+  en: {
+    heroTitle: "Saumya Sales",
+    heroSubtitle: "Wholesale Crockery & Plastic Products at Best Prices",
+    orderNow: "Order Now",
+    viewCatalog: "View Catalog",
+    retailerLogin: "Retailer Login",
+    customerLogin: "Customer Login",
+    wholesaleLogin: "Wholesale Login",
+    inquiry: "Inquiry",
+    wholesaleCategories: "Wholesale Categories",
+    aboutUs: "About & Contact",
+    catalog: "Catalog",
+    bulkInquiry: "Bulk Inquiry",
+    trustTitle: "Why Businesses Trust Us",
+    productCatalog: "Product Catalog",
+    businessEnquiry: "Business Enquiry",
+    downloadCatalog: "Download Catalog (PDF)",
+    requestCallback: "Request Call Back",
+    festiveOffer: "Festive Season Sale! Get up to 15% extra discount on bulk orders."
+  },
+  hi: {
+    heroTitle: "सौम्या सेल्स",
+    heroSubtitle: "थोक क्रॉकरी और प्लास्टिक उत्पाद सर्वोत्तम कीमतों पर",
+    orderNow: "अभी ऑर्डर करें",
+    viewCatalog: "कैटलॉग देखें",
+    retailerLogin: "रिटेलर लॉगिन",
+    customerLogin: "कस्टमर लॉगिन",
+    wholesaleLogin: "थोक लॉगिन",
+    inquiry: "पूछताछ",
+    wholesaleCategories: "थोक श्रेणियां",
+    aboutUs: "हमारे बारे में",
+    catalog: "कैटलॉग",
+    bulkInquiry: "थोक पूछताछ",
+    trustTitle: "व्यवसाय हम पर भरोसा क्यों करते हैं",
+    productCatalog: "उत्पाद कैटलॉग",
+    businessEnquiry: "व्यावसायिक पूछताछ",
+    downloadCatalog: "कैटलॉग डाउनलोड करें (PDF)",
+    requestCallback: "कॉल बैक का अनुरोध करें",
+    festiveOffer: "त्योहारों का सेल! थोक ऑर्डर पर 15% तक अतिरिक्त छूट प्राप्त करें।"
+  }
+};
